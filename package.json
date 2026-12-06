@@ -1,6 +1,22 @@
 {
   "name": "fbook",
   "version": "0.0.0",
+  "description": "A lightweight Angular social networking app for sharing posts and connecting with friends.",
+  "keywords": [
+    "angular",
+    "social-network",
+    "social-media",
+    "typescript",
+    "progressive-web-app"
+  ],
+  "homepage": "https://fbook.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IndranilBhattacharya/fbook.git"
+  },
+  "bugs": {
+    "url": "https://github.com/IndranilBhattacharya/fbook/issues"
+  },
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
