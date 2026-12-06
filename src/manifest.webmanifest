@@ -1,6 +1,7 @@
 {
-  "name": "fbook",
-  "short_name": "fbook",
+  "name": "Fbook",
+  "short_name": "Fbook",
+  "description": "A lightweight social app for sharing posts and connecting with friends.",
   "theme_color": "#0ea5e9",
   "background_color": "#fef3c7",
   "display": "standalone",
